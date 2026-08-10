@@ -1,0 +1,27 @@
+# .NET build output
+bin/
+obj/
+
+# Local runtime and generated distributions
+runtime/
+publish/
+artifacts/
+dist/*
+!dist/.keep
+
+# Operational data
+config.json
+*.log
+logs/
+diagnostics/
+backups/
+FiveM-UDP-Shield-endpoints.cfg
+
+# IDE and OS files
+.vs/
+.vscode/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
+

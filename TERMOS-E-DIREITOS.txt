@@ -1,0 +1,32 @@
+FIVEM UDP SHIELD — TERMOS E DIREITOS
+SourceDump Store — Copyright © 2026
+
+1. DISTRIBUIÇÃO GRATUITA
+Este software é disponibilizado gratuitamente. É proibido vender, revender, alugar, colocar atrás de paywall, sublicenciar mediante pagamento ou cobrar pelo acesso a cópias deste software.
+
+2. UTILIZAÇÃO E CÓPIAS
+É permitida a utilização em servidores próprios e a redistribuição gratuita de cópias, desde que este ficheiro, os termos apresentados no painel, os créditos à SourceDump Store e os avisos de direitos sejam mantidos integralmente.
+
+3. RESTRIÇÕES
+- Não remover ou ocultar créditos, termos, links ou a identidade do projeto.
+- Não alegar autoria original nem apresentar o software como criação própria.
+- Não utilizar o nome SourceDump Store para sugerir parceria ou certificação sem autorização escrita.
+- Não redistribuir versões modificadas de forma enganosa ou sem identificar as alterações.
+
+4. MODIFICAÇÕES
+São permitidas modificações para uso próprio. Uma versão modificada só pode ser redistribuída gratuitamente, deve identificar claramente as alterações e conservar os créditos e estes termos.
+
+5. DOAÇÕES
+Doações são opcionais e destinam-se a apoiar o projeto. Não constituem compra do software, transferência de direitos de autor ou concessão de exclusividade.
+
+6. COMPONENTES DE TERCEIROS
+Bibliotecas, frameworks, fontes, ícones e restantes componentes de terceiros permanecem sujeitos às respetivas licenças e titulares.
+
+7. GARANTIA
+O software é fornecido tal como está, sem garantia de disponibilidade, adequação, ausência de erros ou proteção absoluta contra ataques.
+
+8. ACEITAÇÃO
+A utilização, cópia, modificação ou redistribuição do software implica a aceitação destes termos. A utilização fora destas permissões pode resultar na cessação da licença e no exercício dos direitos legalmente disponíveis pelo titular.
+
+PayPal oficial: https://www.paypal.com/paypalme/rjota
+Discord oficial: https://discord.gg/STtX2ygD8C
